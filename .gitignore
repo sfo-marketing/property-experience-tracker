@@ -29,3 +29,5 @@ npm-debug.log*
 .idea/
 .DS_Store
 *.sw?
+
+geocode-app.html
