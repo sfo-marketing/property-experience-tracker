@@ -1,0 +1,21 @@
+building_name,address,lat,lng,transaction_date,type
+Bay Adelaide East,22 Adelaide St W,43.6495,-79.381,2025-11-04,Sale
+First Canadian Place,100 King St W,43.6483,-79.3806,2025-09-18,Sale
+Scotia Plaza,40 King St W,43.6488,-79.3801,2024-06-30,Lease
+First Canadian Place,100 King St W,43.6483,-79.3806,2024-03-10,Lease
+First Canadian Place,100 King St W,43.6483,-79.3806,2023-05-02,Lease
+Brookfield Place,181 Bay St,43.6474,-79.3781,2023-12-01,Sale
+Brookfield Place,181 Bay St,43.6474,-79.3781,2025-04-15,Lease
+Royal Bank Plaza,200 Bay St,43.6462,-79.3785,2025-07-03,Sale
+Exchange Tower,130 King St W,43.648,-79.383,2025-01-19,Lease
+Sun Life Centre,150 King St W,43.6479,-79.3839,2024-11-27,Sale
+Ernst & Young Tower,222 Bay St,43.6469,-79.3792,2025-04-06,Lease
+Simcoe Place,200 Front St W,43.6449,-79.3854,2023-09-15,Sale
+South Core Tower,16 York St,43.6421,-79.3812,2025-10-02,Sale
+Bremner Tower,10 Bay St,43.6425,-79.3789,2024-03-21,Lease
+Harbour View Estates,88 Harbour St,43.6405,-79.3782,2025-06-11,Sale
+Union Centre,65 Front St W,43.6455,-79.3808,2024-12-05,Lease
+Metro Hall Annex,55 John St,43.6462,-79.3897,,Rental
+Wellington Yards,220 Wellington St W,999,-79.387,2025-03-30,Sale
+Richmond Row,150 Richmond St W,43.6503,-79.3868,2025-08-09,Lease
+Peel Block,20 Bay St,43.6412,-79.3778,2024-05-17,Sale
